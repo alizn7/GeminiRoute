@@ -1,1 +1,1 @@
-vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@67.159.18.8:8443?encryption=none&fp=&host=www.novinky.cz&mode=auto&path=/api/v6/media/02b73b0f/&pbk=T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ&security=reality&sid=27f8050c&sni=www.novinky.cz&type=xhttp#1.🇨🇿 GeminiRoute
+vless://a7595994-695d-484e-bfcb-e9fbb73cfa39@83.141.92.168:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY&security=reality&sid=7a7d19880a9ee786&sni=sladovna.russianpiwo.fun&type=tcp#1.🇨🇿 GeminiRoute
