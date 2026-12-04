@@ -1,2 +1,0 @@
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:55164?security=none&encryption=none&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&type=tcp#1.🇹🇷 GeminiRoute
-vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@45.66.15.135:443?encryption=none&type=xhttp&security=reality&sni=cold-brew.orkhan-d.dev&pbk=wAWxIR1XNmf1L2AtUCs29Yhie00F9htUWDw3crx9um8&sid=d48c244e542d8a42&fp=chrome&mode=stream-one&extra={#2.🇹🇷 GeminiRoute
