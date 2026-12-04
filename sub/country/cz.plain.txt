@@ -1,0 +1,1 @@
+vless://953e3703-4ddc-49a7-a087-c96049d22340@5.39.202.66:443?security=reality&encryption=none&pbk=MJTR5hWXg_OJ472i09Dk8MLct_MbQfPqYwtP2k4viEA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=3b7d0a91ce46f28a#1.🇨🇿 GeminiRoute
