@@ -1,3 +1,2 @@
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=cdn2.plumstatic.com#1.🇮🇳 GeminiRoute
-vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?path=/c54a815e676d9acc&security=tls&encryption=none&insecure=0&host=xray-ikmqcro3-rapid-river-6.cloady.io&fp=chrome&type=ws&allowInsecure=0&sni=xray-ikmqcro3-rapid-river-6.cloady.io#2.🇮🇳 GeminiRoute
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#3.🇮🇳 GeminiRoute
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#2.🇮🇳 GeminiRoute
