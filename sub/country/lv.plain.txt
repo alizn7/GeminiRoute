@@ -1,0 +1,2 @@
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?path=/ws&security=tls&encryption=none&type=ws&allowInsecure=0&sni=s3.plumstatic.com#1.🇱🇻 GeminiRoute
+vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#2.🇱🇻 GeminiRoute
