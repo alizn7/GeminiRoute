@@ -1,2 +1,2 @@
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?flow=xtls-rprx-vision&security=reality&sni=fi-sn.shelter-vpn.site&fp=chrome&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#1.🇱🇻 GeminiRoute
+vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?type=grpc&security=reality&fp=chrome&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&sni=91-108-189-10.sslip.io&mode=gun&serviceName=grpc#1.🇱🇻 GeminiRoute
 vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#2.🇱🇻 GeminiRoute

@@ -1,0 +1,2 @@
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@150.241.72.40:443?mode=stream-up&path=/at1&security=reality&encryption=none&pbk=3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw&host=at1.source-open.cc&fp=chrome&type=xhttp&sni=at1.source-open.cc#1.🇦🇹 GeminiRoute
+vmess://eyJ2IjoiMiIsInBzIjoiMi7wn4em8J+HuSBHZW1pbmlSb3V0ZSIsImFkZCI6IjE1NC40Ny4xOS4yMjUiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
