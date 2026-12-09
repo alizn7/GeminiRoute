@@ -1,1 +1,2 @@
-vless://aa94bcb0-2c60-4f33-8f28-d884f80d7ea0@104.20.26.192:2053?encryption=none&fp=chrome&path=/&pcs=763BA89FA7F1D20DE9A1ADF852981B43260B6C03BB5B6D77A1435EAB7055AC16&security=tls&sni=raYan13-q7QMnvs8-v2.raYAn-13.woRKers.deV&type=ws#1.🇷🇸 GeminiRoute
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#1.🇷🇸 GeminiRoute
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?sni=static-7wpa.sagereef.org&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#2.🇷🇸 GeminiRoute

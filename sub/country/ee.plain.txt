@@ -1,7 +1,5 @@
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#1.🇪🇪 GeminiRoute
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#2.🇪🇪 GeminiRoute
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#3.🇪🇪 GeminiRoute
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#4.🇪🇪 GeminiRoute
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?encryption=none&fp=&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&security=reality&sid=8bb8b79f1b956c75&sni=ea3933t.fi1.h1clayd.click&type=tcp#5.🇪🇪 GeminiRoute
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#6.🇪🇪 GeminiRoute
-vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop&type=tcp#7.🇪🇪 GeminiRoute
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#1.🇪🇪 GeminiRoute
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?allowInsecure=0&headerType=none&encryption=none&insecure=0&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision&type=tcp#2.🇪🇪 GeminiRoute
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&allowInsecure=0&type=tcp&headerType=none&encryption=none&fp=chrome&security=tls&insecure=0#3.🇪🇪 GeminiRoute
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#4.🇪🇪 GeminiRoute
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?security=reality&encryption=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&headerType=none&fp=chrome&type=tcp&sni=ea3933t.fi1.h1clayd.click&sid=8bb8b79f1b956c75#5.🇪🇪 GeminiRoute
