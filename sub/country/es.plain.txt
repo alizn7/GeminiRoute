@@ -1,2 +1,0 @@
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?security=reality&encryption=none&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=fcfff30694e4a94b#1.🇪🇸 GeminiRoute
-vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?security=tls&alpn=h2,http/1.1&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=demsn.welnax.ir#2.🇪🇸 GeminiRoute
