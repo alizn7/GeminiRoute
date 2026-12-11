@@ -1,1 +1,2 @@
 vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop&type=tcp#1.🇪🇪 GeminiRoute
+vless://0c68b325-5c39-4b0d-b528-cdab82fc767e@84.75.64.201:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=6afe6ft.ee1.hopnode.icu&fp=firefox&security=reality&pbk=8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU&sid=83ccdf1a74af46f1#2.🇪🇪 GeminiRoute
