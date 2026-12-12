@@ -1,4 +1,3 @@
 vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?fp=chrome&path=/&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&security=reality&sid=e5bf7369f94cab43&sni=www.apple.com&type=tcp#1.🇨🇭 GeminiRoute
 vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&host=ch2.skskks.top&fp=chrome&type=xhttp&sni=ch2.skskks.top#2.🇨🇭 GeminiRoute
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb#3.🇨🇭 GeminiRoute
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch3.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch3.skskks.top#4.🇨🇭 GeminiRoute
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch3.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch3.skskks.top#3.🇨🇭 GeminiRoute

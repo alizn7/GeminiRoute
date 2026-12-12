@@ -1,1 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=feeds-k8uw.sagereef.org&fp=chrome#1.🇲🇩 GeminiRoute

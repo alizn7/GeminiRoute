@@ -1,3 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&fp=chrome&sni=store-s73x.sagereef.org&serviceName=mobile.api.Event#1.🇷🇸 GeminiRoute
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?sni=static-7wpa.sagereef.org&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#2.🇷🇸 GeminiRoute
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#3.🇷🇸 GeminiRoute

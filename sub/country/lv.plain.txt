@@ -1,1 +1,0 @@
-vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=status74.killershop.shop&fp=firefox&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&sid=1b2a3f#1.🇱🇻 GeminiRoute
