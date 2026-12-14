@@ -1,1 +1,1 @@
-vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?type=ws&headerType=none&host=d18hybc8il36ui.cloudfront.net&path=/zaya#1.🇹🇭 GeminiRoute
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?encryption=none&host=d18hybc8il36ui.cloudfront.net&path=/zaya&security=none&type=ws#1.🇹🇭 GeminiRoute
