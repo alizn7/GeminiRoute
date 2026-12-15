@@ -1,2 +1,2 @@
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@169.40.37.218:25330?flow=xtls-rprx-vision&pbk=-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8&security=reality&sid=d5ecb7f638c7d229&sni=35752dr.es1.hopnode.icu&type=tcp#1.🇪🇸 GeminiRoute
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?fp=chrome&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#1.🇪🇸 GeminiRoute
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@35752dr.es1.hopnode.icu:25330?flow=xtls-rprx-vision&fp=chrome&pbk=-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8&security=reality&sid=d5ecb7f638c7d229&sni=35752dr.es1.hopnode.icu&type=tcp#2.🇪🇸 GeminiRoute
