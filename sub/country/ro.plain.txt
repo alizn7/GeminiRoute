@@ -1,1 +1,0 @@
-vless://39a3a902-ac58-4039-8556-a16f7ee3d0fe@162.249.125.152:443?security=reality&encryption=none&pbk=EJs7N_nnKvhzDvtMpbztdeE8b_KZUxSC8DVTo0Qq5V4&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=312cc83c#1.🇷🇴 GeminiRoute
