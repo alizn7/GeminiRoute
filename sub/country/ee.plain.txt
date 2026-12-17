@@ -1,0 +1,1 @@
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&encryption=none&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&sid=495b02e4ce9bacd3#1.🇪🇪 GeminiRoute
