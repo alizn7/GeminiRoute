@@ -1,2 +1,2 @@
-vless://2b884bbc-5674-4360-a782-62189b5ec314@132.243.65.72:443?mode=auto&security=reality&encryption=none&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&fp=chrome&type=xhttp&sni=player.vimeo.com#1.🇪🇪 GeminiRoute
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443/?type=tcp&encryption=none&flow=&sni=4d4f0et.ee5.tidalnest.shop&fp=chrome&security=reality&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&packetEncoding=xudp#1.🇪🇪 GeminiRoute
 vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&encryption=none&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&sid=495b02e4ce9bacd3#2.🇪🇪 GeminiRoute
