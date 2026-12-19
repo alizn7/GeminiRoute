@@ -1,1 +1,0 @@
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=/images#1.🇹🇼 GeminiRoute
