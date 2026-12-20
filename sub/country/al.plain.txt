@@ -1,1 +1,1 @@
-vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@714b03401f10.salzivo.ir:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=developers.cloudflare.com&fp=chrome&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&spx=/ddd4367b0e96617#1.🇦🇱 GeminiRoute
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@0beb557c63.xorvia.ir:443?encryption=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=y0ag4t.qevdul.ir&fp=chrome&alpn=h2,http/1.1#1.🇦🇱 GeminiRoute
