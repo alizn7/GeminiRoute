@@ -1,2 +1,2 @@
-vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.98:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.tidalnest.shop&type=tcp#1.🇪🇪 GeminiRoute
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.98:443/?type=tcp&encryption=none&flow=&sni=4d4f0et.ee5.tidalnest.shop&security=reality&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a#1.🇪🇪 GeminiRoute
 vless://f3fc37d0-262c-4545-bfb6-89905405ed14@132.243.74.210:443?security=reality&encryption=none&pbk=fY7pNGNNfUPvgSLPkwwUM5qsiIwOdHVV4FnaZvjyHwc&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.wikipedia.org&sid=8c2a1950542261ee#2.🇪🇪 GeminiRoute
