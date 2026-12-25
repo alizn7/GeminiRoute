@@ -1,2 +1,2 @@
-vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?path=/put&security=none&encryption=none&host=ds6fb3q8fg3nh.cloudfront.net&type=ws#1.🇹🇭 GeminiRoute
-vless://64f1b1f0-6544-41c0-9ebf-c57997383b63@119.59.98.52:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A&sid=a6d88500078b6e0e&type=tcp&headerType=none#2.🇹🇭 GeminiRoute
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80/?type=ws&encryption=none&flow=&host=d37bawnvqx75hf.cloudfront.net&path=/yay#1.🇹🇭 GeminiRoute
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?path=/put&security=none&encryption=none&host=ds6fb3q8fg3nh.cloudfront.net&type=ws#2.🇹🇭 GeminiRoute

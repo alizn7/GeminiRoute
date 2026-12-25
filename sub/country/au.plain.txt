@@ -1,1 +1,0 @@
-trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#1.🇦🇺 GeminiRoute
