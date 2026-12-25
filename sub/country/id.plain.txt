@@ -1,0 +1,1 @@
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.21.83.94:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http/1.1&type=ws&host=xx.jimobenpao.com&path=/&insecure=0#1.🇮🇩 GeminiRoute
