@@ -1,1 +1,0 @@
-vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&security=reality&sid=0487227ce0c90d69&sni=www.ubuntu.com&type=tcp#1.🇱🇻 GeminiRoute
