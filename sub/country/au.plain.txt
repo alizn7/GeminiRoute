@@ -1,1 +1,0 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.157.168:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#1.🇦🇺 GeminiRoute
