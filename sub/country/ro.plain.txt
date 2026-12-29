@@ -1,1 +1,1 @@
-vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d06d78e974491b6e&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&encryption=none#1.🇷🇴 GeminiRoute
+vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#1.🇷🇴 GeminiRoute
