@@ -1,1 +1,1 @@
-vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#1.🇷🇴 GeminiRoute
+vmess://eyJ2IjoiMiIsInBzIjoiMS7wn4e38J+HtCBHZW1pbmlSb3V0ZSIsImFkZCI6IjE3Mi4xMTEuMTMwLjE1IiwicG9ydCI6MTEzNzEsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSJ9

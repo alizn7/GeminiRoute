@@ -1,1 +1,0 @@
-vless://ca89d559-5459-4bce-8ace-dd46bc72c7e7@103.77.106.197:443?security=reality&flow=xtls-rprx-vision&pbk=mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE&sid=d89f9c220834f97d&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/#1.🇮🇩 GeminiRoute
