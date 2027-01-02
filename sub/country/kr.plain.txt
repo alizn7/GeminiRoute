@@ -1,4 +1,4 @@
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#1.🇰🇷 GeminiRoute
-vless://e7765aef-85f4-4462-a599-a07bbe3919b5@108.165.140.148:8443?flow=xtls-rprx-vision&security=reality&sni=w0n2t.anitama.net&fp=chrome&pbk=KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM&sid=a0#2.🇰🇷 GeminiRoute
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.176.226.66:52014?type=tcp&security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#3.🇰🇷 GeminiRoute
-vmess://eyJhZGQiOiIxMzIuMTQ1LjgwLjIzMCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoia3IwMi5hMGEueHl6IiwiaWQiOiI1MTU1ODYwZS1kMDdkLTQ2YzMtOTEyOC0zYWZiZDg0NjI2YzciLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiODAiLCJwcyI6IjQu8J+HsPCfh7cgR2VtaW5pUm91dGUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.176.226.66:52014?type=tcp&security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#2.🇰🇷 GeminiRoute
+vless://e7765aef-85f4-4462-a599-a07bbe3919b5@108.165.140.148:8443?flow=xtls-rprx-vision&security=reality&sni=w0n2t.anitama.net&fp=chrome&pbk=KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM&sid=a0#3.🇰🇷 GeminiRoute
+vless://92ab1244-9730-48d4-a899-2eb0619bd04f@152.67.211.114:58337?allowInsecure=1&sni=firefly-free-nodes-91k.pages.dev&type=ws&host=firefly-free-nodes-91k.pages.dev&path=/flow=&fp=chrome&security=tls#4.🇰🇷 GeminiRoute
